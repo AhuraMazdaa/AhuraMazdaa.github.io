@@ -1,0 +1,13 @@
+:root {
+  color-scheme: dark;
+  --board: #050816;
+  --panel: #0b1025;
+  --panel-raised: #111a38;
+  --ink: #e8f0ff;
+  --muted: #94a5c7;
+  --mint: #62f4a9;
+  --cyan: #55c7ff;
+  --amber: #ffc857;
+  --line: #263861;
+  --pixel-font: "Courier New", Courier, monospace;
+}
