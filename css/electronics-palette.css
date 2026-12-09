@@ -1,0 +1,29 @@
+:root {
+  color-scheme: dark;
+  --board: #050816;
+  --board-deep: #02040d;
+  --panel: #0b1025;
+  --panel-raised: #111a38;
+  --ink: #edf4ff;
+  --muted: #aabbd8;
+  --mint: #62f4a9;
+  --cyan: #55c7ff;
+  --amber: #ffc857;
+  --red: #ff6680;
+  --line: #263861;
+  --line-bright: #3d6791;
+  --shadow: #02040d;
+  --header: rgba(5, 8, 22, .94);
+  --easter-bg: rgba(5, 8, 22, .97);
+  --post-panel: rgba(11, 16, 37, .9);
+  --post-panel-hover: rgba(17, 26, 56, .96);
+  --chip: #080d20;
+  --code: #0a1328;
+  --segment-off: #1e3150;
+  --segment-edge: #14213a;
+  --grid-major: rgba(85, 199, 255, .045);
+  --grid-minor: rgba(85, 199, 255, .018);
+  --cyan-glow: rgba(85, 199, 255, .09);
+  --mint-glow: rgba(98, 244, 169, .42);
+  --pixel-font: "Courier New", Courier, monospace;
+}
